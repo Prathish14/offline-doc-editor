@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Office - Document Editor</title>
+  <link href="/static/quill/quill.snow.css" rel="stylesheet">
+  <link href="/static/styles.css" rel="stylesheet">
+</head>
+<body>
+  <h1>Smart Office</h1>
+  <p>Create and edit documents. All data stays on this server.</p>
+
+  <div class="toolbar">
+    <button type="button" id="btnNew">New document</button>
+    <button type="button" id="btnSave">Save</button>
+    <button type="button" id="btnLoadTemplate">Load template</button>
+    <select id="templateSelect" style="display: none;">
+      <option value="">-- Choose template --</option>
+    </select>
+    <span class="current-doc" id="currentDoc"></span>
+  </div>
+
+  <div id="editor"></div>
+  <p class="error" id="error" role="alert"></p>
+
+  <div class="doc-list">
+    <h2>Saved documents</h2>
+    <ul id="docList"></ul>
+  </div>
+
+  <script src="/static/quill/quill.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

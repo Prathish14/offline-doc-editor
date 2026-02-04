@@ -1,0 +1,52 @@
+{
+  "ops": [
+    {
+      "insert": "Meeting Notes"
+    },
+    {
+      "attributes": {
+        "header": 1
+      },
+      "insert": "\n"
+    },
+    {
+      "insert": "\nDate: \nAttendees: \n"
+    },
+    {
+      "attributes": {
+        "bold": true
+      },
+      "insert": "Agenda:"
+    },
+    {
+      "insert": "\n\u2022 jhugug\n\u2022 jhuui\n\u2022 jhhih\n\n"
+    },
+    {
+      "attributes": {
+        "bold": true
+      },
+      "insert": "Notes:"
+    },
+    {
+      "insert": "\n"
+    },
+    {
+      "attributes": {
+        "bold": true
+      },
+      "insert": "i am good heree"
+    },
+    {
+      "insert": "\n\n\n"
+    },
+    {
+      "attributes": {
+        "bold": true
+      },
+      "insert": "Action items:"
+    },
+    {
+      "insert": "\n\u2022 op2\n\u2022 op1\n"
+    }
+  ]
+}

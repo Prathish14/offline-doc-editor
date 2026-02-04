@@ -1,0 +1,19 @@
+{
+  "ops": [
+    { "insert": "Meeting Notes\n", "attributes": { "header": 1 } },
+    { "insert": "\n" },
+    { "insert": "Date: " },
+    { "insert": "\n" },
+    { "insert": "Attendees: " },
+    { "insert": "\n" },
+    { "insert": "Agenda:\n", "attributes": { "bold": true } },
+    { "insert": "• \n" },
+    { "insert": "• \n" },
+    { "insert": "• \n" },
+    { "insert": "\nNotes:\n", "attributes": { "bold": true } },
+    { "insert": "\n" },
+    { "insert": "\nAction items:\n", "attributes": { "bold": true } },
+    { "insert": "• \n" },
+    { "insert": "• \n" }
+  ]
+}

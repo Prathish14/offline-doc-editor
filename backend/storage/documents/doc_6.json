@@ -1,0 +1,7 @@
+{
+  "ops": [
+    {
+      "insert": "hi there\n"
+    }
+  ]
+}

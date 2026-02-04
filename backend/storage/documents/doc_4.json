@@ -1,0 +1,34 @@
+{
+  "ops": [
+    {
+      "insert": "OFFICIAL LETTER"
+    },
+    {
+      "attributes": {
+        "header": 1
+      },
+      "insert": "\n"
+    },
+    {
+      "insert": "\nDate: feb4/2026\n"
+    },
+    {
+      "attributes": {
+        "bold": true
+      },
+      "insert": "To: pop@gmail.com"
+    },
+    {
+      "insert": "\n\n"
+    },
+    {
+      "attributes": {
+        "bold": true
+      },
+      "insert": "Subject: i am good"
+    },
+    {
+      "insert": "\n\nDear Sir/Madam,\n\ni am your fan.\n\nYours faithfully,\n\nprathish\n"
+    }
+  ]
+}

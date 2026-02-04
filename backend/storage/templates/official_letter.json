@@ -1,0 +1,16 @@
+{
+  "ops": [
+    { "insert": "OFFICIAL LETTER\n", "attributes": { "header": 1 } },
+    { "insert": "\n" },
+    { "insert": "Date: " },
+    { "insert": "\n" },
+    { "insert": "To:\n", "attributes": { "bold": true } },
+    { "insert": "\n" },
+    { "insert": "Subject:\n", "attributes": { "bold": true } },
+    { "insert": "\n" },
+    { "insert": "Dear Sir/Madam,\n\n" },
+    { "insert": "[Body of the letter]\n\n" },
+    { "insert": "Yours faithfully,\n\n" },
+    { "insert": "[Signature]\n" }
+  ]
+}
